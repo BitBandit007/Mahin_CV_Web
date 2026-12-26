@@ -5,72 +5,101 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md. Mohaimin Mahin | Computer Science & Engineering</title>
 <meta name="description" content="Portfolio of Md. Mohaimin Mahin, a final-year Computer Science and Engineering student in Dhaka.">
-<link rel="stylesheet" href="style.css?v=2">
+<meta property="og:title" content="Md. Mohaimin Mahin">
+<meta property="og:description" content="Final-year Computer Science and Engineering student in Dhaka. Projects, skills and contact details.">
+<meta property="og:image" content="https://bitbandit007.github.io/Mahin_CV_Web/images/share.png">
+<meta property="og:url" content="https://bitbandit007.github.io/Mahin_CV_Web/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<div class="bar"><nav class="wrap" aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div>
-<header class="wrap">
+<div class="bar"><div class="wrap">
+  <a class="brand" href="#top">Mohaimin Mahin</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></div>
+
+<header class="hero wrap" id="top">
   <div>
     <h1>Md. Mohaimin Mahin</h1>
-    <p class="role">Computer Science &amp; Engineering, BUBT</p>
-    <p class="lead">Final-year student in Dhaka. I solve problems and build projects with the help of AI coding tools.</p>
-    <p class="links"><a class="button" href="mailto:s.mohaiminmahin@gmail.com">Email me</a><a href="https://github.com/BitBandit007">GitHub</a><a href="https://www.linkedin.com/in/mdmohaiminmahin7000">LinkedIn</a></p>
+    <p class="lead">Final-year Computer Science and Engineering student in Dhaka. I solve problems and build projects with the help of AI coding tools.</p>
+    <p class="actions"><a class="button" href="mailto:s.mohaiminmahin@gmail.com">Email me</a><a href="https://github.com/BitBandit007">GitHub</a><a href="https://www.linkedin.com/in/mdmohaiminmahin7000">LinkedIn</a></p>
+    <p class="open">Open to trainee, internship and junior roles in software, web or IT.</p>
   </div>
-  <img src="images/Passport%20sieze%20pic.jpg" alt="Portrait of Md. Mohaimin Mahin" width="458" height="545">
+  <figure>
+    <div class="portrait"><canvas id="ring" aria-hidden="true"></canvas><img src="images/portrait.png" alt="Portrait of Md. Mohaimin Mahin" width="458" height="545"></div>
+    <figcaption>The ring is drawn pixel by pixel with the midpoint circle algorithm, the same one used in my Whac-A-Mole game. <button type="button" id="again">Draw it again</button></figcaption>
+  </figure>
 </header>
-<main class="wrap">
-<section id="projects">
-  <h2>Projects</h2>
-  <div>
-  <article>
-    <img src="images/aegis.png" alt="Aegis admin dashboard with sign-in statistics and a user directory">
-    <div><h3><a href="https://github.com/BitBandit007/Aegis-Secure-Portal">Aegis: Secure Access Portal</a></h3>
-    <p>A login portal with two-factor authentication, account lockout, new-device alerts and defences against SQL injection, XSS and CSRF. Covered by 14 end-to-end security tests.</p>
-    <p class="meta">Node.js, Express, SQLite. Team of 2.</p></div>
+
+<main>
+<section id="work" class="wrap">
+  <h2>Selected work</h2>
+  <article class="lead-project">
+    <a class="shot" href="https://github.com/BitBandit007/Aegis-Secure-Portal"><img src="images/aegis.png" alt="Aegis admin dashboard with sign-in statistics, recent alerts and a user directory" width="1366" height="830"></a>
+    <div class="about">
+      <div><h3><a href="https://github.com/BitBandit007/Aegis-Secure-Portal">Aegis: Secure Access Portal</a></h3>
+      <p class="meta">Node.js, Express, SQLite. Team of 2.</p></div>
+      <p>A login portal with two-factor authentication, new-device alerts and an admin dashboard. Its 14 end-to-end tests attack the running app with SQL injection, XSS, CSRF and repeated wrong passwords.</p>
+    </div>
+    <h4>What happens when someone signs in</h4>
+    <ol class="flow">
+      <li><b>Request check</b>Limits attempts per address and rejects forged requests.</li>
+      <li><b>Lockout check</b>Refuses a locked account before testing the password.</li>
+      <li><b>Password</b>Compares salted scrypt hashes in constant time.</li>
+      <li><b>Second factor</b>Asks for an authenticator or email code.</li>
+      <li><b>New session</b>Issues a fresh session and flags unknown devices.</li>
+    </ol>
   </article>
-  <article>
-    <img src="images/whac-a-mole.png" alt="Whac-A-Mole game board with six coloured moles and a hammer">
-    <div><h3><a href="https://github.com/BitBandit007/Whac_A_Mole">Whac-A-Mole</a></h3>
-    <p>An arcade game where every pixel comes from classic graphics algorithms instead of a drawing library. I worked on the game engine, board, entities, HUD and graphics algorithms.</p>
-    <p class="meta">Python, NumPy, pygame. Team of 2.</p></div>
-  </article>
-  <article>
-    <img class="chart" src="images/retention.png" alt="ROC curves comparing four churn prediction models">
-    <div><h3><a href="https://github.com/BitBandit007/Customer-Retention-Mining">Customer Retention Mining</a></h3>
-    <p>Finds products bought together in 541,909 retail transactions, then uses those patterns to help predict which customers will not return. Best ROC-AUC: 0.75.</p>
-    <p class="meta">Python, scikit-learn, mlxtend. Team of 5.</p></div>
-  </article>
+  <div class="pair">
+    <article>
+      <a class="shot" href="https://github.com/BitBandit007/Whac_A_Mole"><img src="images/whac-a-mole.png" alt="Whac-A-Mole board with six coloured moles and a hammer" width="1000" height="700"></a>
+      <h3><a href="https://github.com/BitBandit007/Whac_A_Mole">Whac-A-Mole</a></h3>
+      <p class="meta">Python, NumPy, pygame. Team of 2.</p>
+      <p>An arcade game where every pixel comes from classic graphics algorithms instead of a drawing library. I worked on the engine, board, entities, HUD and graphics algorithms.</p>
+    </article>
+    <article>
+      <a class="shot chart" href="https://github.com/BitBandit007/Customer-Retention-Mining"><img src="images/retention.png" alt="ROC curves comparing four churn prediction models"></a>
+      <h3><a href="https://github.com/BitBandit007/Customer-Retention-Mining">Customer Retention Mining</a></h3>
+      <p class="meta">Python, scikit-learn, mlxtend. Team of 5.</p>
+      <p>Finds products bought together in 541,909 retail transactions, then uses those patterns to help predict which customers will not return. Best ROC-AUC: 0.75.</p>
+    </article>
   </div>
 </section>
-<section id="skills">
-  <h2>Skills</h2>
+
+<section id="skills" class="tint"><div class="wrap split">
+  <h2>What I bring</h2>
   <div>
-  <dl>
-    <dt>Problem solving</dt><dd>150+ algorithm and data structure problems solved, including on LeetCode</dd>
-    <dt>AI-assisted work</dt><dd>Building, testing and debugging projects with AI coding tools</dd>
-    <dt>Languages used</dt><dd>Python, JavaScript, Java, C, C++, Dart</dd>
-    <dt>Web and mobile</dt><dd>Node.js, Express, HTML, CSS, Flutter, Firebase</dd>
-    <dt>Data and AI</dt><dd>PyTorch, scikit-learn, NumPy, OpenCV</dd>
-    <dt>Networking</dt><dd>Subnetting, VLANs, routing and switching (CCNA training)</dd>
-  </dl>
+    <p class="big">150+ algorithm and data structure problems solved on online judges, including LeetCode.</p>
+    <dl>
+      <div><dt>AI-assisted work</dt><dd>Building, testing and debugging projects with AI coding tools</dd></div>
+      <div><dt>Languages used</dt><dd>Python, JavaScript, Java, C, C++, Dart</dd></div>
+      <div><dt>Web and mobile</dt><dd>Node.js, Express, HTML, CSS, Flutter, Firebase</dd></div>
+      <div><dt>Data and AI</dt><dd>PyTorch, scikit-learn, NumPy, OpenCV</dd></div>
+      <div><dt>Networking</dt><dd>Subnetting, VLANs, routing and switching</dd></div>
+      <div><dt>Spoken languages</dt><dd>Bangla (native), English (professional)</dd></div>
+    </dl>
   </div>
-</section>
-<section id="education">
+</div></section>
+
+<section id="education" class="wrap split">
   <h2>Education</h2>
-  <div>
-  <dl>
-    <dt>B.Sc. in CSE</dt><dd>Bangladesh University of Business &amp; Technology. CGPA 3.73/4.00. Coursework complete, thesis defence remaining.</dd>
-    <dt>Diploma in CSE</dt><dd>Kushtia Polytechnic Institute, 2022. CGPA 3.28/4.00.</dd>
-    <dt>CCNA training</dt><dd>CSL IT, December 2021 to March 2022.</dd>
-  </dl>
-  </div>
-</section>
-<section id="contact">
-  <h2>Contact</h2>
-  <div>
-  <p>I'm open to trainee, internship and junior roles in software, web or IT, in Dhaka or remote. <a href="mailto:s.mohaiminmahin@gmail.com">s.mohaiminmahin@gmail.com</a></p>
-  </div>
+  <ol class="edu">
+    <li><span>2026</span><div><h3>B.Sc. in Computer Science &amp; Engineering</h3><p>Bangladesh University of Business &amp; Technology. CGPA 3.73 out of 4.00.</p><p class="meta">Coursework complete, thesis defence remaining.</p></div></li>
+    <li><span>2022</span><div><h3>Diploma in Computer Science &amp; Engineering</h3><p>Kushtia Polytechnic Institute. CGPA 3.28 out of 4.00.</p></div></li>
+    <li><span>2022</span><div><h3>CCNA industrial training</h3><p>CSL IT. Three months, December 2021 to March 2022.</p></div></li>
+  </ol>
 </section>
 </main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Hiring for a junior team?</h2>
+  <a class="mail" href="mailto:s.mohaiminmahin@gmail.com">s.mohaiminmahin@gmail.com</a>
+  <p>Based in Dhaka, available on site or remote. <a href="https://github.com/BitBandit007">GitHub</a> <a href="https://www.linkedin.com/in/mdmohaiminmahin7000">LinkedIn</a></p>
+</div></footer>
+<script src="ring.js"></script>
 </body>
 </html>
