@@ -1,15 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Portfolio of Mahin</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Mohaimin Mahin | Software & Web Developer</title>
+<meta name="description" content="Portfolio of Md. Mohaimin Mahin, a junior software and web developer in Dhaka with a security focus.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Wellcome to my Online CV </h1>
-<img src="images/Passport sieze pic.jpg" alt="">
-<a href="contact.html">contact me</a>
-
-    
+<header class="wrap">
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <h1>Md. Mohaimin Mahin</h1>
+  <p class="lead">Junior software and web developer in Dhaka. I build applications and take their security seriously.</p>
+  <p><a class="button" href="mailto:s.mohaiminmahin@gmail.com">Email me</a> <a class="button quiet" href="https://github.com/BitBandit007">GitHub</a> <a class="button quiet" href="https://www.linkedin.com/in/mdmohaiminmahin7000">LinkedIn</a></p>
+</header>
+<main class="wrap">
+<section id="projects">
+  <h2>Projects</h2>
+  <article>
+    <img src="images/aegis.png" alt="Aegis admin dashboard with sign-in statistics and a user directory">
+    <div><h3><a href="https://github.com/BitBandit007/Aegis-Secure-Portal">Aegis: Secure Access Portal</a></h3>
+    <p>A login portal with two-factor authentication, account lockout, new-device alerts and defences against SQL injection, XSS and CSRF. Covered by 14 end-to-end security tests.</p>
+    <p class="meta">Node.js, Express, SQLite. Team of 2.</p></div>
+  </article>
+  <article>
+    <img src="images/whac-a-mole.png" alt="Whac-A-Mole game board with six coloured moles and a hammer">
+    <div><h3><a href="https://github.com/BitBandit007/Whac_A_Mole">Whac-A-Mole</a></h3>
+    <p>An arcade game where every pixel is drawn by hand-written graphics algorithms. I worked on the game engine, board, entities, HUD and graphics algorithms.</p>
+    <p class="meta">Python, NumPy, pygame. Team of 2.</p></div>
+  </article>
+  <article>
+    <img class="chart" src="images/retention.png" alt="ROC curves comparing four churn prediction models">
+    <div><h3><a href="https://github.com/BitBandit007/Customer-Retention-Mining">Customer Retention Mining</a></h3>
+    <p>Finds products bought together in 541,909 retail transactions, then uses those patterns to help predict which customers will not return. Best ROC-AUC: 0.75.</p>
+    <p class="meta">Python, scikit-learn, mlxtend. Team of 5.</p></div>
+  </article>
+</section>
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <dt>Languages</dt><dd>Python, JavaScript, Java, C, C++, Dart</dd>
+    <dt>Web and mobile</dt><dd>Node.js, Express, HTML, CSS, Flutter, Firebase</dd>
+    <dt>Data and AI</dt><dd>PyTorch, scikit-learn, NumPy, OpenCV</dd>
+    <dt>Networking</dt><dd>Subnetting, VLANs, routing and switching (CCNA training)</dd>
+    <dt>Problem solving</dt><dd>150+ algorithm and data structure problems solved</dd>
+  </dl>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <dl>
+    <dt>B.Sc. in CSE</dt><dd>Bangladesh University of Business &amp; Technology. CGPA 3.73/4.00. Coursework complete, thesis defence remaining.</dd>
+    <dt>Diploma in CSE</dt><dd>Kushtia Polytechnic Institute, 2022. CGPA 3.28/4.00.</dd>
+    <dt>CCNA training</dt><dd>CSL IT, December 2021 to March 2022.</dd>
+  </dl>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I'm open to junior software and web developer roles, in Dhaka or remote. <a href="mailto:s.mohaiminmahin@gmail.com">s.mohaiminmahin@gmail.com</a></p>
+</section>
+</main>
 </body>
 </html>
